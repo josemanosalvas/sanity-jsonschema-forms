@@ -2,11 +2,19 @@
   "name": "sanity-rjsf",
   "version": "0.0.0",
   "description": "Compile forms authored with @sanity/form-toolkit into RJSF JSON Schema + uiSchema.",
-  "keywords": ["sanity", "form-toolkit", "rjsf", "react-jsonschema-form", "json-schema"],
+  "keywords": [
+    "sanity",
+    "form-toolkit",
+    "rjsf",
+    "react-jsonschema-form",
+    "json-schema"
+  ],
   "license": "MIT",
   "type": "module",
   "sideEffects": false,
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -25,7 +33,9 @@
     "@sanity/form-toolkit": "^3.0.0"
   },
   "peerDependenciesMeta": {
-    "@sanity/form-toolkit": { "optional": true }
+    "@sanity/form-toolkit": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@rjsf/core": "^6.8.0",
@@ -40,6 +50,7 @@
     "jsdom": "^30.0.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
+    "sanity-form-fixtures": "workspace:*",
     "tsdown": "^0.23.0",
     "typescript": "^5.9.3",
     "vitest": "^5.0.0"
