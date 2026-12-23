@@ -22,16 +22,15 @@ import {toJsonFormsProps} from 'sanity-jsonschema-forms/jsonforms'
 
 - `schema` is [JSON Schema Draft 7](https://json-schema.org/draft-07), declared by its `$schema` and valid on its own; validate submissions against it on the server with AJV.
 - `messages` carries the error messages editors wrote, keyed by field and AJV keyword; each adapter delivers them its own way.
-- `diagnostics` lists everything the compiler could not carry. It never throws on content.
+- `diagnostics` lists every field, rule and default the compiler dropped or could not carry exactly. `toJsonSchema` does not throw on malformed content.
 
 Inspect diagnostics before accepting submissions: dropped fields and lossy
 rules are not enforced by the generated schema.
 
-Fifteen of form-toolkit's sixteen built-in field types compile; `file` is
-deferred until a submission representation for it is settled. A rule
-Draft 7 cannot carry (a date bound,
-a range step that does not count from zero) is reported, never encoded as
-a validator extension.
+Fifteen of form-toolkit's sixteen built-in field types compile. `file` is
+unsupported: form-toolkit defines no JSON representation of a submitted
+file. A rule Draft 7 cannot carry (a date bound, a range step that does not
+count from zero) is reported, never encoded as a validator extension.
 
 Using the root entry needs no renderer dependencies; the adapters' peers are
 optional. The form document is typed structurally, so `@sanity/form-toolkit`
@@ -39,7 +38,7 @@ need not be installed where the form is rendered. `./rjsf` needs
 `@rjsf/utils` (types only), `./jsonforms` needs `@jsonforms/core` (types only). Neither adapter imports
 a renderer at runtime.
 
-Documentation, examples and the design record:
+Documentation and the comparison example:
 https://github.com/josemanosalvas/sanity-jsonschema-forms
 
 Status: `0.x`, experimental. Not affiliated with Sanity.io. MIT.
