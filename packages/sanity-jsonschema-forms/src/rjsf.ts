@@ -1,7 +1,7 @@
 import type {Experimental_DefaultFormStateBehavior, RJSFSchema, RJSFValidationError, UiSchema} from '@rjsf/utils'
 
 import {trimmed} from './internal/field'
-import {presentationFields} from './internal/fields'
+import {presentationFields} from './internal/presentation'
 import type {FormToolkitForm, MessageKeyword, ToJsonSchemaResult} from './types'
 
 export interface RjsfProps {

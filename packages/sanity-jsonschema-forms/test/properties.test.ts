@@ -7,7 +7,7 @@ import {describe, expect, test} from 'vitest'
 
 import {FORM_TOOLKIT_FIELD_TYPES, toJsonSchema} from '../src'
 import type {FormToolkitField, FormToolkitForm} from '../src'
-import {presentationFields} from '../src/internal/fields'
+import {presentationFields} from '../src/internal/presentation'
 
 const RULE_TYPES = [...new Set(Object.values(FORM_TOOLKIT_FIELD_TYPES).flat()), 'bogus']
 const FIELD_TYPES = [...Object.keys(FORM_TOOLKIT_FIELD_TYPES), 'bogus', '']

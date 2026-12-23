@@ -8,7 +8,7 @@ the RJSF and JSON Forms adapters supply presentation.
 | --- | --- |
 | Field types, name checks, choice-field classification | `src/internal/field.ts` |
 | Draft 7 schema, validation rules, defaults, diagnostics | `src/to-json-schema.ts` |
-| Accepted fields' source types and placeholders | `src/internal/fields.ts` |
+| Accepted fields' source types and placeholders | `src/internal/presentation.ts` |
 | Widgets, layout, message delivery, renderer quirks | `src/rjsf.ts`, `src/jsonforms.ts` |
 
 Paths above are relative to `packages/sanity-jsonschema-forms`.

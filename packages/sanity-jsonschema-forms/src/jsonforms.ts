@@ -1,7 +1,7 @@
 import type {ControlElement, JsonSchema7, Translator, UISchemaElement, VerticalLayout} from '@jsonforms/core'
 
 import {trimmed} from './internal/field'
-import {presentationFields} from './internal/fields'
+import {presentationFields} from './internal/presentation'
 import type {FormToolkitForm, MessageKeyword, ToJsonSchemaResult} from './types'
 
 export interface JsonFormsProps {
