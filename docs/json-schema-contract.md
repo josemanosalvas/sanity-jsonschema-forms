@@ -85,20 +85,26 @@ skip constraint validation; JSON Schema `required` has no such exemption.)
 
 ## Defaults
 
-A stored default enters the schema as `default` when it has the value shape
-the type implies: a number for `number` and `range`, `true`/`false` for a
-lone checkbox, one of the choices for `select`/`radio`, a calendar date
-with a year greater than zero for `date`, the pattern's form for
-`datetime-local`, `time` and `color`, an RFC 3986 URI for `url`, checked
-with the grammar ajv-formats uses for `format: uri` rather than the
-WHATWG parser behind the native input (a default must satisfy both), an
-email address as ajv-formats checks `format: email` for `email`.
-Anything that violates the type-implied value shape is dropped with
-`warning invalid-default-value`; tests check defaults against their type-implied shape. Authored rules are not checked
-against defaults, for any type, so a `number` default of `0` under an
-authored minimum of `1` starts invalid; nor is `required`, so a required
-lone checkbox with a stored default of `false` starts unticked and
-invalid.
+A stored default becomes `default` only when it has the value shape its
+type implies:
+
+| type | a default is kept when it is |
+| --- | --- |
+| `text`, `textarea`, `tel`, `hidden` | any string |
+| `number`, `range` | a number |
+| lone checkbox | `true` or `false` |
+| `select`, `radio` | one of the choices |
+| `date` | a calendar date with a year greater than zero |
+| `datetime-local`, `time`, `color` | a match for the type's pattern |
+| `url` | accepted by both the RFC 3986 grammar ajv-formats uses for `format: uri` and the WHATWG parser behind the native input |
+| `email` | accepted by ajv-formats' `format: email` |
+
+A default that fails this check is dropped with
+`warning invalid-default-value`. A checkbox group carries no default: a
+stored one is ignored with `info ignored-default-value`. Defaults are not
+checked against authored rules or `required`: a `number` default of `0`
+under an authored minimum of `1` starts invalid, and so does a required
+lone checkbox with a stored default of `false`.
 
 ## Validation rules
 
