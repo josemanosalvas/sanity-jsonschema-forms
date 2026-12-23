@@ -9,7 +9,14 @@ import {toJsonFormsProps} from 'sanity-jsonschema-forms/jsonforms'
 const compiled = toJsonSchema(form)
 const {schema, uischema, translate, initialData, submitText} = toJsonFormsProps(form, compiled)
 
-<JsonForms schema={schema} uischema={uischema} data={initialData} renderers={vanillaRenderers} cells={vanillaCells} i18n={{translate}} />
+<JsonForms
+  schema={schema}
+  uischema={uischema}
+  data={initialData}
+  renderers={vanillaRenderers}
+  cells={vanillaCells}
+  i18n={{translate}}
+/>
 ```
 
 Peer: `@jsonforms/core` `^3.8.0` (types only). Tested with

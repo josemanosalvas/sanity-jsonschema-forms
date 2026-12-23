@@ -9,7 +9,13 @@ import {toRjsfProps} from 'sanity-jsonschema-forms/rjsf'
 const compiled = toJsonSchema(form)
 const {schema, uiSchema, formProps, transformErrors} = toRjsfProps(form, compiled)
 
-<Form {...formProps} schema={schema} uiSchema={uiSchema} validator={validator} transformErrors={transformErrors} />
+<Form
+  {...formProps}
+  schema={schema}
+  uiSchema={uiSchema}
+  validator={validator}
+  transformErrors={transformErrors}
+/>
 ```
 
 Peer: `@rjsf/utils` (types only). Tested with `@rjsf/*` 6.8.0.

@@ -46,7 +46,12 @@ See [docs/adapters](docs/adapters) for setup.
 import {createClient} from '@sanity/client'
 import {toJsonSchema} from 'sanity-jsonschema-forms'
 
-const client = createClient({projectId: '<project-id>', dataset: 'production', apiVersion: '2026-09-04', useCdn: true})
+const client = createClient({
+  projectId: '<project-id>',
+  dataset: 'production',
+  apiVersion: '2026-09-04',
+  useCdn: true,
+})
 const form = await client.fetch(
   `*[_type == "form" && id.current == $id][0]{
     title, id, submitButton,
@@ -74,7 +79,13 @@ import validator from '@rjsf/validator-ajv8'
 import {toRjsfProps} from 'sanity-jsonschema-forms/rjsf'
 
 const {schema, uiSchema, formProps, transformErrors} = toRjsfProps(form, compiled)
-<Form {...formProps} schema={schema} uiSchema={uiSchema} validator={validator} transformErrors={transformErrors} />
+<Form
+  {...formProps}
+  schema={schema}
+  uiSchema={uiSchema}
+  validator={validator}
+  transformErrors={transformErrors}
+/>
 ```
 
 ```tsx
@@ -83,7 +94,14 @@ import {vanillaCells, vanillaRenderers} from '@jsonforms/vanilla-renderers'
 import {toJsonFormsProps} from 'sanity-jsonschema-forms/jsonforms'
 
 const {schema, uischema, translate, initialData} = toJsonFormsProps(form, compiled)
-<JsonForms schema={schema} uischema={uischema} data={initialData} i18n={{translate}} renderers={vanillaRenderers} cells={vanillaCells} />
+<JsonForms
+  schema={schema}
+  uischema={uischema}
+  data={initialData}
+  i18n={{translate}}
+  renderers={vanillaRenderers}
+  cells={vanillaCells}
+/>
 ```
 
 And on the server:
