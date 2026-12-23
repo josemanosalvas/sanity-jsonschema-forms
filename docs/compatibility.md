@@ -97,7 +97,7 @@ the schema and JSON Forms' and RJSF's validators ignore the keyword and
 check nothing. A hand-written pattern cannot reproduce the URL parser
 either (it percent-encodes some spaces and rejects others). The type is
 therefore listed as narrower: the standard format, with the gap stated
-and pinned in the fixture. A host that must accept internationalized
+and pinned in the fixture. A host that must accept internationalised
 URLs should percent-encode before validating.
 
 ### Date bounds: `minDate` and `maxDate`
@@ -129,7 +129,7 @@ carries the authored rules, not the widget's defaults.
 
 form-toolkit defines a native file input but no JSON upload representation.
 A host must choose between a data URL, multipart upload, or asset reference,
-and define upload authorization, size and type checks. The compiler drops
+and define upload authorisation, size and type checks. The compiler drops
 `file` and its rules until such a contract exists.
 
 ## Validation rules

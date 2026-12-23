@@ -39,10 +39,10 @@ diagnostics; compile errors in code should still fail loudly.
 For a value-contract change, add submissions with explicit accept/reject
 verdicts to `packages/fixtures`; `test/parity.test.ts` checks all three
 validators. For a compiler edge case, add a focused regression. For widget
-changes, assert visible behavior in the real render tests. The JSON Forms
+changes, assert visible behaviour in the real render tests. The JSON Forms
 tests use the comparison example's checkbox-group renderer directly.
 
-Update the contract or compatibility table when behavior changes. Keep
+Update the contract or compatibility table when behaviour changes. Keep
 `test/types.test.ts`: typechecking it catches upstream document-type drift.
 
 ## Release

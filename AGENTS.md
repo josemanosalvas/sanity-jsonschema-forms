@@ -8,7 +8,7 @@ RJSF and JSON Forms adapters add presentation without changing the schema.
   shared with adapters; keep it independent of compilation.
 - `packages/fixtures`: upstream-shaped forms and submission verdicts.
 - `examples/compare`: both renderers; its checkbox-group control is also tested.
-- `docs/json-schema-contract.md` and `docs/compatibility.md`: behavior and gaps.
+- `docs/json-schema-contract.md` and `docs/compatibility.md`: behaviour and gaps.
 
 Use the pinned pnpm version. Workspace imports resolve to source; do not build
 before each test run.
@@ -20,7 +20,7 @@ pnpm verify:quick            # lint + types + tests without jsdom
 pnpm verify                  # final gate; also checks renders, packed exports, example
 ```
 
-Preserve public exports and diagnostic codes. Test changed behavior, not
+Preserve public exports and diagnostic codes. Test changed behaviour, not
 constant spellings or wrapper calls. Submission-contract changes need parity
 cases in the shared fixtures; renderer changes need real render assertions.
 Keep comments for non-obvious semantics and upstream workarounds. Avoid adding

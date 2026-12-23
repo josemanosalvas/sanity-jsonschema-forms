@@ -9,7 +9,7 @@ export const messyForm: FormDataProps = {
     {label: 'Reserved name', name: 'constructor', type: 'text'},
     {label: 'First', name: 'dup', type: 'text'},
     {label: 'Second', name: 'dup', type: 'text'},
-    {name: 'unlabeled', type: 'text'},
+    {name: 'unlabelled', type: 'text'},
     {
       label: 'Bad rules',
       name: 'badRules',

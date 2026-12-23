@@ -80,7 +80,7 @@ describe('toJsonSchema: messy content', () => {
   test('keeps only compilable fields, in source order', () => {
     expect(Object.keys(schema.properties ?? {})).toStrictEqual([
       'dup',
-      'unlabeled',
+      'unlabelled',
       'badRules',
       'badDefault',
       'empty',

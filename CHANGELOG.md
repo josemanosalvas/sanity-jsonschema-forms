@@ -8,7 +8,7 @@ All notable changes to `sanity-jsonschema-forms`. Semantic versioning; until
 - Recover from malformed form, field, choice and validation containers with
   diagnostics; add `invalid-form` for invalid documents and field arrays.
 - Clear stale messages when a later constraint has no authored message;
-  normalize field types before checking date bounds.
+  normalise field types before checking date bounds.
 - Remove overlapping repetitions in the datetime-local year pattern.
 - Keep compiler code out of adapter imports and remove the JSON Forms
   adapter's runtime dependency on `@jsonforms/core` (types-only peer remains).

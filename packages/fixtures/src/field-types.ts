@@ -125,7 +125,7 @@ export const fieldTypesSubmissions = {
   valid: {data: accepted, verdict: 'accept'},
   websiteHttp: oneChange({website: 'http://example.com'}, 'reject'),
   // A native `url` input accepts these; `format: uri` (RFC 3986) needs them percent-encoded. Documented narrowing.
-  websiteInternationalizedHost: oneChange({website: 'https://例え.jp'}, 'reject'),
+  websiteInternationalisedHost: oneChange({website: 'https://例え.jp'}, 'reject'),
   websiteNonAscii: oneChange({website: 'https://example.com/ü'}, 'reject'),
   websiteRelative: oneChange({website: 'example.com'}, 'reject'),
   websiteSpace: oneChange({website: 'https://exa mple.com'}, 'reject'),
