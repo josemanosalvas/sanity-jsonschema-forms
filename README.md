@@ -26,8 +26,19 @@ flowchart LR
 pnpm add sanity-jsonschema-forms
 ```
 
-Then the form library of your choice. The compiler and adapters have no runtime renderer
-dependencies; adapter peers supply types. See [docs/adapters](docs/adapters).
+Then add the renderer you use. The adapters import renderer types only, so
+`@rjsf/utils` and `@jsonforms/core` are optional peer dependencies.
+
+```bash
+# RJSF with the shadcn theme
+pnpm add @rjsf/core @rjsf/utils @rjsf/validator-ajv8 @rjsf/shadcn
+# JSON Forms with the vanilla renderers
+pnpm add @jsonforms/core @jsonforms/react @jsonforms/vanilla-renderers
+# server validation
+pnpm add ajv ajv-formats
+```
+
+See [docs/adapters](docs/adapters) for setup.
 
 ## Use
 
