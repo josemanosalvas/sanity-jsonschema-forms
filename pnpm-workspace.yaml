@@ -3,10 +3,4 @@ packages:
   - examples/*
 allowBuilds:
   esbuild: true
-minimumReleaseAgeExclude:
-  - '@vitest/mocker@5.0.0'
-  - '@vitest/spy@5.0.0'
-  - tsdown@0.23.0
-  - vitest@5.0.0
-  - ultracite@7.10.8
 autoInstallPeers: false
