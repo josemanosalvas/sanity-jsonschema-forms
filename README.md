@@ -9,6 +9,9 @@ uses a schema-driven renderer or needs a portable validation contract.
 For a simple React form, form-toolkit's own renderer may be enough. This
 package does not provide submission storage, uploads, or a Studio builder.
 
+Status: experimental. The API may change between minor versions until
+`1.0`. Not affiliated with Sanity.io.
+
 ```mermaid
 flowchart LR
   form["@sanity/form-toolkit<br>form document"] --> compile["toJsonSchema(form)"]
@@ -91,22 +94,20 @@ const isValidSubmission = ajv.compile(schema)
 - [Compatibility](docs/compatibility.md): supported types, losses and diagnostics.
 - [Adapters](docs/adapters): renderer setup and limitations.
 
-## Repository
-
-```
-packages/sanity-jsonschema-forms/  the package
-packages/fixtures/                 private: form documents and submissions used by tests
-examples/compare/                  one compiled form rendered by both adapters
-docs/
-```
+## Development
 
 ```bash
 pnpm install
-pnpm verify:quick # lint, types, tests without jsdom
-pnpm verify       # full CI gate, including renders and packed-package imports
-pnpm dev       # examples/compare on http://localhost:5174
+pnpm verify:quick  # lint, types, tests without jsdom
+pnpm verify        # full CI gate, including renders and packed-package imports
+pnpm dev           # examples/compare on http://localhost:5174
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Status: `0.x`, experimental; the
-public API may change between minor versions until `1.0`. Not affiliated
-with Sanity.io. MIT.
+The package is in `packages/sanity-jsonschema-forms`. `packages/fixtures`
+holds the form documents and submissions the tests use. `examples/compare`
+renders one compiled form with both adapters. See
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+MIT
