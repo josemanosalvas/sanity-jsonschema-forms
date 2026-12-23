@@ -150,7 +150,7 @@ describe('toJsonSchema: messy content', () => {
   })
 })
 
-describe('toJsonSchema: field types added in 0.2', () => {
+describe('toJsonSchema: field types form', () => {
   const {schema, messages, diagnostics} = toJsonSchema(fieldTypesForm)
 
   test('compiles every type to a portable Draft 7 shape', () => {

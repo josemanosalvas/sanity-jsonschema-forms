@@ -2,7 +2,7 @@ import type {FormDataProps} from '@sanity/form-toolkit/form-renderer'
 
 import type {Submission} from './submissions'
 
-/** The eight field types added in 0.2, each with a valid default and every rule the Studio offers for it. */
+/** url, tel, hidden, color, date, datetime-local, time and range, each with a valid default and every rule the Studio offers for it. */
 export const fieldTypesForm: FormDataProps = {
   fields: [
     {

@@ -105,7 +105,7 @@ describe('RJSF presentation adapter', () => {
     expect(text).toContain("must have required property 'I agree to be contacted'")
   })
 
-  describe('field types added in 0.2', () => {
+  describe('field types form', () => {
     const compiledTypes = toJsonSchema(fieldTypesForm)
     const props = toRjsfProps(fieldTypesForm, compiledTypes)
 

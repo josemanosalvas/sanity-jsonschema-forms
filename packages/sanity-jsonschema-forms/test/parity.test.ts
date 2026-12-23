@@ -18,7 +18,7 @@ const suites = [
   },
   {
     form: fieldTypesForm,
-    name: 'field types added in 0.2',
+    name: 'field types form',
     submissions: fieldTypesSubmissions as Record<string, Submission>,
   },
 ]

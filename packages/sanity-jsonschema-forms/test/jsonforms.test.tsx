@@ -128,7 +128,7 @@ describe('JSON Forms presentation adapter', () => {
     await waitFor(() => expect(latest).toMatchObject({fullName: 'Ada'}))
   })
 
-  describe('field types added in 0.2', () => {
+  describe('field types form', () => {
     const compiledTypes = toJsonSchema(fieldTypesForm)
     const props = toJsonFormsProps(fieldTypesForm, compiledTypes)
 

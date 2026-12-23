@@ -1,6 +1,6 @@
 import type {FormDataProps} from '@sanity/form-toolkit/form-renderer'
 
-/** A form document as GROQ returns it, using every supported field type and validation rule once. */
+/** A form document as GROQ returns it: text, email, number, select, radio, checkbox and textarea fields, some with validation rules. */
 export const contactForm: FormDataProps = {
   fields: [
     {
