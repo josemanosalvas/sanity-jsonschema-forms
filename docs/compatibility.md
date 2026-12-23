@@ -46,7 +46,7 @@ Fifteen compile. Each has one of four statuses:
 | `datetime-local` | supported, lossy rule | `string` + `pattern` for the HTML local date and time value: leap years, year > 0, four or more year digits, no timezone. `minDate`/`maxDate` are dropped |
 | `time` | supported | `string` + `pattern` for `HH:MM`, optional seconds |
 | `color` | supported | `string` + `pattern` for `#` and six hexadecimal digits |
-| `file` | unsupported | none; see "Why `file` is not compiled" |
+| `file` | unsupported | none; see "Why `file` is deferred" |
 | custom types from `formSchema({fields})` | never | opaque to this package (`error unknown-field-type`) |
 
 ### Temporal values: why `pattern`, not `format`

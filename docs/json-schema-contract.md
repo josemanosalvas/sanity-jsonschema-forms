@@ -40,7 +40,7 @@ compiled form revisions do not collide in a validator's schema registry.
 | `datetime-local` | `{type: "string", pattern: DATETIME_LOCAL_PATTERN}` | the HTML local date and time value: `YYYY-MM-DDTHH:MM`, optional `:SS` and `.sss`, never a timezone; month lengths, leap years, year > 0, four or more year digits |
 | `time` | `{type: "string", pattern: TIME_PATTERN}` | `HH:MM`, optional `:SS` and `.sss`, never a timezone |
 | `color` | `{type: "string", pattern: COLOR_PATTERN}` | `#` and six hexadecimal digits, either case; a default is lowercased as the native input reports it |
-| `file` | not compiled | deferred: form-toolkit defines no JSON representation of a submitted file, and choosing one is a submission contract of its own; see [compatibility.md](compatibility.md) |
+| `file` | not compiled | unsupported: form-toolkit defines no JSON representation of a submitted file, and choosing one is a submission contract of its own; see [compatibility.md](compatibility.md) |
 
 `TIME_PATTERN`, `DATETIME_LOCAL_PATTERN` and `COLOR_PATTERN` are exported
 from the root entry. The temporal types use a `pattern` because AJV's
